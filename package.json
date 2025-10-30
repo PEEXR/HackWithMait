@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "@tailwindcss/vite": "^4.1.16",
+    "lucide-react": "^0.548.0",
+    "react-router-dom": "^7.9.5",
+    "serve": "^14.2.5",
+    "tailwind": "^4.0.0"
+  }
+}
